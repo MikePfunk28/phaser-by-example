@@ -11,7 +11,7 @@
   "dependencies": {
     "blastemup": "file:",
     "easystarjs": "^0.4.4",
-    "express": "^4.17.1",
+    "express": "^4.22.1",
     "phaser": "^3.87.0",
     "socket.io": "^4.1.3"
   },
