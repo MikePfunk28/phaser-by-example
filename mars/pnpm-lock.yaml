@@ -8,6 +8,9 @@ dependencies:
   easystarjs:
     specifier: ^0.4.4
     version: 0.4.4
+  marstranded:
+    specifier: 'file:'
+    version: 'file:'
   phaser:
     specifier: ^3.80.1
     version: 3.80.1
@@ -674,4 +677,15 @@ packages:
     dependencies:
       tr46: 0.0.3
       webidl-conversions: 3.0.1
+    dev: false
+
+  'file:':
+    resolution: {directory: '', type: directory}
+    name: marstranded
+    dependencies:
+      easystarjs: 0.4.4
+      phaser: 3.80.1
+      phaser3-rex-plugins: 1.80.2
+    transitivePeerDependencies:
+      - encoding
     dev: false
